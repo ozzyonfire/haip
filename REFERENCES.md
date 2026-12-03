@@ -20,4 +20,4 @@ Starting points from project discussions. Links are references for further inves
 | RFC 6901 | https://www.rfc-editor.org/rfc/rfc6901 | JSON Pointer |
 | RFC 6902 | https://www.rfc-editor.org/rfc/rfc6902 | JSON Patch |
 
-Faucet does not require any of the agent frameworks or UI protocols listed above. The research task is to determine which existing abstractions can be reused or adapted, and whether Faucet's semantic, cross-device and persistent-surface goals warrant distinct wire semantics.
+HAIP does not require any of the agent frameworks or UI protocols listed above. The research task is to determine which existing abstractions can be reused or adapted, and whether HAIP's semantic, cross-device and persistent-surface goals warrant distinct wire semantics.

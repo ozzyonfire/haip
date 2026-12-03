@@ -4,7 +4,7 @@
 Read README.md, DESIGN.md, ROADMAP.md, spec/*.md, and examples/smart-home/SCENARIO.md before changing the architecture. The specification is pre-alpha; illustrative examples are not yet normative wire schemas. Consult spec/open-questions.md before resolving ambiguity.
 
 ## Architectural invariants
-- Faucet is an interface protocol, not an agent framework, chat UI library, or hosting platform.
+- HAIP is an interface protocol, not an agent framework, chat UI library, or hosting platform.
 - Agent declares semantic intent, state bindings, and actions. Client owns presentation, accessibility, layout and input adaptation.
 - No device-specific business logic in the agent. Negotiate capabilities and provide semantic fallbacks; do not branch on user-agent strings.
 - No executable remote UI, arbitrary HTML/JS, CSS, or framework-specific component props in the core wire schema.

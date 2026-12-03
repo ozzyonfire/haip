@@ -1,6 +1,6 @@
-# Faucet: design rationale
+# HAIP: design rationale
 
-**Intelligence on tap.** One independently hosted agent, many interchangeable clients. A client may be a browser, SwiftUI app, terminal, ESP32/LVGL display, or voice interface. Client developers implement semantic primitives and optionally richer combinations; skins are client-side choices, not remote application code.
+One independently hosted agent, many interchangeable clients. A client may be a browser, SwiftUI app, terminal, ESP32/LVGL display, or voice interface. Client developers implement semantic primitives and optionally richer combinations; skins are client-side choices, not remote application code.
 
 ## Problem
 Current agent experiences are commonly tied to a particular conversation UI or application frontend. We want agents to publish ongoing interactive surfaces, with native presentation, discoverable capabilities and shared state. A user can connect from a different device without rewriting the agent or requiring the model to learn each platform's UI toolkit.
@@ -23,10 +23,10 @@ An extension can expose a thermostat contract with a custom renderer on a rich c
 The agent manifest declares required primitives and optional versioned extensions. Observed usage can produce a development compatibility report: native, fallback, or unsupported. This is preferable to prompting the LLM for an exhaustive component inventory, which cannot guarantee future behavior. Improve the client incrementally, based on real usage and conformance tests. A central marketplace is not required.
 
 ## Prior art
-A2UI is the closest conceptual precedent: declarative agent-generated UI and client renderers. AG-UI addresses bidirectional agent/client events and state. MCP-UI and MCP Apps bring interactive resources/apps into MCP hosts. W3C Web of Things and Universal Remote Console offer useful precedents for semantic affordances and interchangeable interfaces. Faucet explores their intersection with persistent cross-device agent surfaces, a deliberately semantic core, deterministic actions and constrained device profiles. This is a design hypothesis, not a claim that existing projects cannot support these features. Evaluate reuse before introducing incompatible inventions.
+A2UI is the closest conceptual precedent: declarative agent-generated UI and client renderers. AG-UI addresses bidirectional agent/client events and state. MCP-UI and MCP Apps bring interactive resources/apps into MCP hosts. W3C Web of Things and Universal Remote Console offer useful precedents for semantic affordances and interchangeable interfaces. HAIP explores their intersection with persistent cross-device agent surfaces, a deliberately semantic core, deterministic actions and constrained device profiles. This is a design hypothesis, not a claim that existing projects cannot support these features. Evaluate reuse before introducing incompatible inventions.
 
 ## Runtime boundaries
-Home Assistant owns actual device truth. Faucet owns authorized interface projections, subscriptions and action dispatch. Pi Durable can persist agent execution and application documents; it is an optional adapter, not the wire contract. LLM reasoning is needed when constructing or changing interfaces, not for every switch press. The first agent should be deterministic so failures in the protocol can be isolated from model behavior.
+Home Assistant owns actual device truth. HAIP owns authorized interface projections, subscriptions and action dispatch. Pi Durable can persist agent execution and application documents; it is an optional adapter, not the wire contract. LLM reasoning is needed when constructing or changing interfaces, not for every switch press. The first agent should be deterministic so failures in the protocol can be isolated from model behavior.
 
 ## Non-goals
 A new agent framework, universal device functionality regardless of hardware, remote executable UI, pixel-perfect parity, cloud marketplace, full offline editing, or a premature stable v1. See ROADMAP.md and spec/open-questions.md.
