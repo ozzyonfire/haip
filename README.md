@@ -1,5 +1,7 @@
 # HAIP
 
+*One agent, every interface.*
+
 **Human-Agent Interaction Protocol** — pronounced "hype."
 
 An open semantic interface protocol for agents. Build an agent once; interact with it from anything: web, native, terminal, voice or embedded hardware.
